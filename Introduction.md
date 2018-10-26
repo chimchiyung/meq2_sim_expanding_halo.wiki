@@ -1,3 +1,3 @@
-This is a numerical project aims at simulating the evolution of an ![f1] diocotron mode of a pure electron plasma core, when a thin dilute halo of electron expands across the mode resonant radius.
+This is a numerical project aims at simulating the evolution of an ![f1] diocotron mode of a pure electron plasma core, when a thin dilute halo of electron expands across the mode resonant radius. This simulation is inspired by an [experiment](http://nnp.ucsd.edu/pdf_files/AAK_DiocDamp_PhysRevLett_112_115003.pdf) in the UCSD nonneutral plasma group.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
