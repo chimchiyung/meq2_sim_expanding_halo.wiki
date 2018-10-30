@@ -12,5 +12,5 @@ The simulation considers a region surrounded by a perfectly conducting wall of r
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=(\theta,P_\theta=eBr^2/2c)
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=H=e\phi
 [f8]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{E}\times\mathbf{B}
-[f9]: http://chart.apis.google.com/chart?cht=tx&chl=\partial_tn+[n,H]=0
-[f9]: http://chart.apis.google.com/chart?cht=tx&chl=\nabla^2\phi=-4\pine
+[f9]: http://chart.apis.google.com/chart?cht=tx&chl=\partial_tn +[n,H]=0
+[f10]: http://chart.apis.google.com/chart?cht=tx&chl=\nabla^2\phi=-4\pine
