@@ -4,6 +4,8 @@ The simulation considers a region surrounded by a perfectly conducting wall of r
 
 Consider an ![f12] diocotron mode where the core is elliptically deformed, with a surface ripple displacement ![f13]. This mode is [supported by the drift-Poisson system](http://nnp.ucsd.edu/pdf_files/PF02397.PDF), with the frequency ![f14]. As one scan the radius outward from the core, the angular drift velocity ![f15] decreases. At a certain radius, the angular drift velocity matches with the mode frequency by ![f16], and the flow is in resonance with the mode. That resonant radius is ![f17].
 
+
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=R_w
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=R_c
