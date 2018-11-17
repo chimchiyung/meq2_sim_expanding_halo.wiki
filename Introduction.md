@@ -4,7 +4,9 @@ The simulation considers a region surrounded by a perfectly conducting wall of r
 
 Consider an ![f12] diocotron mode where the core is elliptically deformed, with a surface ripple displacement ![f13]. This mode is [supported by the drift-Poisson system](http://nnp.ucsd.edu/pdf_files/PF02397.PDF), with the frequency ![f14]. As one scan the radius outward from the core, the angular drift velocity ![f15] decreases. At a certain radius, the angular drift velocity matches with the mode frequency by ![f16], and the flow is in resonance with the mode. That resonant radius is ![f17].
 
-[[https://raw.githubusercontent.com/chimchiyung/meq2_sim_expanding_halo/master/mode_illustration.png]]
+The subject of investigation is the interaction between the mode and a thin halo outside the core. What we have in mind is a thin halo of low-density spreading radially outward due to particle transport. As particles spread outwards and reach the resonance radius, we expect strong interaction with the mode and therefore changing the mode amplitude and frequency.
+
+[[https://raw.githubusercontent.com/chimchiyung/meq2_sim_expanding_halo/master/mode_illustration.png]] [[https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/master/density_illustration.png]]
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=R_w
