@@ -6,7 +6,7 @@ Consider an ![f12] diocotron mode where the core is elliptically deformed, with 
 
 The subject of investigation is the interaction between the mode and a thin halo outside the core. What we have in mind is a thin halo of low-density spreading radially outward due to particle transport. As particles spread outwards and reach the resonance radius, we expect strong interaction with the mode and therefore changing the mode amplitude and frequency.
 
-[[https://raw.githubusercontent.com/chimchiyung/meq2_sim_expanding_halo/master/mode_illustration.png]] [[https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/master/density_illustration.png]]
+[[https://raw.githubusercontent.com/chimchiyung/meq2_sim_expanding_halo/plots/mode_illustration.png]] [[https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/plots/density_illustration.png]]
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=R_w
