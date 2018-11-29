@@ -10,7 +10,7 @@ The subject of investigation is the interaction between the mode and a thin halo
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=R_w
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=R_c
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=R_p
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{B}=B\hat{z}
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{v}=c\mathbf{E}\times\mathbf{B}/B^2
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=(\theta,P_\theta=eBr^2/2c)
