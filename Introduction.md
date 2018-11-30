@@ -10,7 +10,7 @@ The subject of investigation is the interaction between the mode and a thin halo
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=R_w
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=R_p
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=R_c
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{B}=B\hat{z}
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{v}=c\mathbf{E}\times\mathbf{B}/B^2
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=(\theta,P_\theta=eBr^2/2c)
@@ -21,7 +21,7 @@ The subject of investigation is the interaction between the mode and a thin halo
 [f11]: http://chart.apis.google.com/chart?cht=tx&chl=\nabla^2\phi=-4{\pi}ne
 [f12]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f13]: http://chart.apis.google.com/chart?cht=tx&chl=D_2
-[f14]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_2=\frac{\omega_E}{2}[1%2B\frac{R_p^4}{R_w^4}]
+[f14]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_2=\frac{\omega_E}{2}[1%2B\frac{R_c^4}{R_w^4}]
 [f15]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_E(r)=\omega_E/r^2
 [f16]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_E(r_2)=\omega_2/2
-[f17]: http://chart.apis.google.com/chart?cht=tx&chl=r_2=R_p\sqrt{\frac{2}{1%2BR_p^4/R_w^4}}
+[f17]: http://chart.apis.google.com/chart?cht=tx&chl=r_2=R_c\sqrt{\frac{2}{1%2BR_c^4/R_w^4}}
