@@ -2,7 +2,7 @@ The sizes of different physical quantities are chosen with the published [experi
 
 The grounded container has a wall radius ![f1], and the plasma core radius is ![f2]. We choose the halo expansion velocity by mobility to be ![f3]. The core density is ![f4], and the halo density is ![f5]. The magnetic field strength is ![f6].
 
-The ![f7]-drift frequency of the plasma core is given by ![f8], where ![f9] is the plasma frequency and ![f10], calculated referring to the Plasma Formulary. This drift frequency is important because ![f11] sets the unit of time in the simulation.
+The ![f7]-drift frequency of the plasma core is given by ![f8], where ![f9] is the plasma frequency and ![f10], calculated referring to the Plasma Formulary. This drift frequency is important because ![f11] sets the unit of time in the simulation. The unit of length is the core radius ![f12].
 
 The parameters are set via the script [parmtrconv.f90](https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/master/parmtrconv.f90).
 
@@ -17,3 +17,4 @@ The parameters are set via the script [parmtrconv.f90](https://github.com/chimch
 [f9]: http://chart.apis.google.com/chart?cht=tx&chl=\omega_p
 [f10]: http://chart.apis.google.com/chart?cht=tx&chl=\Omega_c
 [f11]: http://chart.apis.google.com/chart?cht=tx&chl=1/\omega_E
+[f12]: http://chart.apis.google.com/chart?cht=tx&chl=R_c
