@@ -8,7 +8,7 @@ The subject of investigation is the interaction between the mode and a thin halo
 
 [[https://raw.githubusercontent.com/chimchiyung/meq2_sim_expanding_halo/plots/mode_illustration.png]] [[https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/plots/density_illustration.png]]
 
-For more details, there is a [write-up in PDF](https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/plots/main.pdf) for the project, in preparation for publication.
+For more details, there is a [write-up in PDF](https://github.com/chimchiyung/meq2_sim_expanding_halo/blob/plots/m%3D2%20damping%20paper.pdf) for the project, published in 2021.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=2
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=R_w
